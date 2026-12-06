@@ -1,278 +1,164 @@
- <div align="center">
+<div align="center">
 
-# 👋 Hey, I'm Shrioma Pal
+<img src="https://vercel.app" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Software+Engineer+%7C+Backend+%26+AI+Systems;Python+%7C+AI%2FML+%7C+Research+Enthusiast;Building+AI-Powered+Products+%26+Scalable+Systems;Exploring+Deep+Learning+%26+Reinforcement+Learning;Turning+Research+Ideas+into+Working+Solutions+%F0%9F%9A%80" />
+<img src="https://demolab.com" />
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=shriom17&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
+<a href="https://vercel.app">
+  <img src="https://shields.io" />
+</a>
+<a href="https://linkedin.com">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://kaggle.com">
+  <img src="https://shields.io" />
+</a>
+<a href="https://codolio.com">
+  <img src="https://shields.io" />
+</a>
+<a href="mailto:shriomapal@gmail.com">
+  <img src="https://shields.io" />
+</a>
+
+<br><br>
+
+<img src="https://komarev.com" />
+<img src="https://shields.io" />
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-<div align="center">
+I am a **Backend & Applied AI Engineer** specializing in scalable API architectures, Retrieval-Augmented Generation (RAG), Reinforcement Learning, and LLM fine-tuning. I focus on bridging the gap between experimental AI research and reliable, production-ready software systems.
 
-### 🚀 Building. Experimenting. Engineering.
-
-I'm a **Software Engineer focused on AI/ML and Backend Engineering**, passionate about building intelligent systems, scalable applications, and solving challenging real-world problems.
-
-I enjoy working across the engineering lifecycle — from exploring research ideas and experimenting with ML models to developing backend systems and building end-to-end applications.
-
-</div>
-
-<table align="center">
+<table align="center" width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 💡 What I Do
-
-- 🔧 Build **Backend Systems & REST APIs**
-- 🤖 Develop **AI/ML-Powered Applications**
-- 🧠 Experiment with **Deep Learning & Reinforcement Learning**
-- 🔬 Explore **AI Research & Experimental Approaches**
-- 🌐 Build **End-to-End Software Products**
-- 💻 Solve **DSA & Problem-Solving Challenges**
-- 🏗️ Explore **System Design & Scalable Architecture**
+### ⚙️ Core Engineering Focus
+- 🔧 **Backend Architecture:** High-performance REST APIs with FastAPI, Flask, Node.js, & TypeScript
+- 🤖 **Applied GenAI & RAG:** Context-aware LLM pipelines using LangChain, FAISS, & Semantic Search
+- 🧠 **ML & Reasoning:** PyTorch, Reinforcement Learning (OpenEnv), & Test-Time LoRA / SFT / RFT
+- 🗄️ **Data & Deployment:** PostgreSQL, MongoDB, Prisma ORM, JWT Auth, & Docker
 
 </td>
-
 <td width="50%" valign="top">
 
-### 🎯 What I'm Working Towards
-
-- ⚡ Becoming a stronger **Software Engineer**
-- 🐍 Deepening expertise in **Python**
-- 🤖 Exploring **Machine Learning & Deep Learning**
-- 🔬 Experimenting with **Novel AI Approaches**
-- 🧠 Exploring **Reinforcement Learning & ARC-AGI**
-- ☁️ Building **Production-Ready AI Systems**
-- 🏗️ Strengthening **Backend Architecture & System Design**
+### 🏆 Key Milestones & Recognition
+- 🥇 **Meta PyTorch OpenEnv Hackathon:** Finalist — **Top 2.8%** out of 31,000+ global teams
+- 💡 **Infosys Global Hackathon:** Finalist — **Top 33** among 1,942 participants
+- 🧩 **ARC-AGI-2 Kaggle Benchmark:** Ranked **#732 (Top 20.7%)** in abstract reasoning
+- 🌟 **Labdox Pvt. Ltd.:** Awarded **Intern of the Month** for backend API & streaming delivery
 
 </td>
 </tr>
 </table>
 
-<div align="center">
+---
 
-**💻 Code • 🧠 Research • ⚙️ Engineer • 🚀 Build • 🔄 Repeat**
+## 🔬 Ongoing Research
 
-</div>
+### 🧩 ARC-AGI-2 — Hybrid Reasoning (`Grid-JEPA + Qwen3-4B`)
+> **Abstract Reasoning × Representation Learning × LLM Post-Training**
+
+`Python` • `PyTorch` • `Qwen3-4B` • `SFT` • `RFT` • `Test-Time LoRA`
+
+- Developing a hybrid reasoning architecture combining **Custom Grid-JEPA** spatial representations with **Qwen3-4B** for abstract grid pattern generalization.
+- Benchmarking **Supervised Fine-Tuning (SFT)**, **Reinforcement Fine-Tuning (RFT)**, and **Test-Time LoRA** adaptation to improve out-of-distribution reasoning accuracy on ARC-AGI-2 tasks.
 
 ---
 
-# 🏆 Highlights
+## 🚀 Featured Engineering Projects
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-| 🚀 Achievement | 🏅 Recognition |
-| :---: | :---: |
-| 🤖 **Meta PyTorch OpenEnv Hackathon** | **Finalist — Top 2.8% of 31K+ teams** |
-| 💡 **Infosys Global Hackathon** | **Finalist — Top 33 Teams** |
-| 💼 **Labdox Internship** | **Intern of the Month** |
-| 🧠 **AI / ML & Full-Stack Projects** | **Multiple End-to-End Applications** |
+### 🏥 MedFlow-OpenEnv
+> **Reinforcement Learning × Healthcare Triage**
 
-</div>
+`Python` • `PyTorch` • `Q-Learning` • `OpenEnv` • `FastAPI`
 
----
-
-# 🚀 Featured Projects
-
-## 🏥 MedFlow-OpenEnv
-
-> **Reinforcement Learning × Healthcare × AI Agents**
-
-```text
-Python • Flask • OpenEnv • Q-Learning • PyTorch
-```
-
-A hospital triage environment designed for experimenting with reinforcement-learning agents that make patient prioritization and resource-allocation decisions.
-
-- 🤖 Custom Reinforcement Learning Environment
-- 🏥 Simulated Healthcare Decision-Making
-- 🧠 Q-Learning Agent & Reward-Based Learning
-- 🧪 Evaluation Against Random Baselines
-- 🏆 Meta PyTorch OpenEnv Hackathon Finalist
+- Built a Gym-style simulated hospital triage environment to optimize patient prioritization and bed/resource allocation.
+- Engineered reward-driven agent policies (`assign`, `prioritize`, `discharge`, `wait`) outperforming random baselines across training episodes.
+- 🏆 **Meta PyTorch OpenEnv Hackathon Finalist**
 
 🔗 **[Explore Repository](https://github.com/shriom17/MedFlow-OpenEnv)**
 
----
+</td>
+<td width="50%" valign="top">
 
-## 🧠 MindScape
+### 🧠 MindScape
+> **Applied GenAI × Computer Vision × RAG**
 
-> **AI × Computer Vision × RAG**
+`Python` • `FastAPI` • `React` • `LangChain` • `FAISS` • `DeepFace`
 
-```text
-Python • React • FastAPI • LangChain • DeepFace • FAISS
-```
-
-An AI-powered mental wellness platform featuring facial emotion analysis and a Retrieval-Augmented Generation conversational assistant.
-
-- ✨ Facial Expression & Mood Analysis
-- 🤖 AI-Powered Conversational Assistant
-- 🧠 Retrieval-Augmented Generation (RAG)
-- 🔗 Backend APIs & AI Integration
-- 🧪 Backend Testing with Pytest
+- Developed an AI mental wellness platform combining real-time facial emotion detection (`OpenCV` + `DeepFace`) with empathetic conversational support.
+- Architected a Gita-grounded **RAG pipeline** using `LangChain` and `FAISS` vector search for low-latency, context-aware responses.
+- 🧪 Verified API reliability with automated `Pytest` suites.
 
 🔗 **[Explore Repository](https://github.com/shriom17/MindScape)**
 
----
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-## 🌾 KisanMitra
+### 🌾 KisanMitra — AI-Powered Agriculture Platform
+> **Computer Vision × Multilingual AI × Full-Stack**
 
-> **Agriculture × AI × Full-Stack Development**
+`Python` • `Flask` • `React` • `Node.js` • `MongoDB` • `TensorFlow` • `PyTorch`
 
-```text
-Python • Flask • React • Node.js • MongoDB
-```
-
-A full-stack agriculture platform connecting farmers with intelligent advisory services and marketplace functionality.
-
-- 🌱 Agricultural Advisory Platform
-- 🤖 AI-Based Crop Disease Detection
-- 🔧 REST API Architecture
-- 🗄️ MongoDB Integration
-- 🌐 Farmer-to-Customer Marketplace Concept
+- Built an end-to-end agritech platform featuring automated crop disease detection, multilingual voice/text advisory, and a direct farmer-to-buyer marketplace workflow.
 
 🔗 **[Explore Repository](https://github.com/shriom17/KisanMitra)**
 
----
-
-# 🔬 Research Interests & Exploration
-
-<div align="center">
-
-### Exploring the intersection of AI, Learning Algorithms & Problem Solving
-
-</div>
-
-- 🧠 **Deep Learning:** Neural Networks, Representation Learning & Embeddings
-- 🔄 **Reinforcement Learning:** Q-Learning, Policy Optimization & Agent-Based Learning
-- 🧩 **ARC-AGI:** Abstract Reasoning, Pattern Recognition & Generalization
-- 🔬 **AI Research:** Experimental Architectures, Hypothesis Testing & Model Evaluation
-- ⚡ **Learning Systems:** Exploring how models learn patterns, representations and generalizable solutions
-
-**Current research direction:** Exploring experimental approaches to improve generalization and reasoning in AI systems.
-
----
-
-# 💼 Experience
-
-### `Web Developer Intern` @ Labdox
-
-**March 2026 → May 2026**
-
-```text
-Node.js • TypeScript • Prisma • JWT • REST APIs • HLS
-```
-
-- 🔹 Built and maintained backend services
-- 🔹 Developed REST APIs using **Node.js & TypeScript**
-- 🔹 Worked with **Prisma ORM**
-- 🔹 Implemented **JWT-based authentication**
-- 🔹 Worked with **HLS video streaming**
-- 🏅 Recognized as **Intern of the Month**
-
----
-
-# ⚡ Tech Arsenal
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="33%">
-
-### 💻 Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript" />
-
 </td>
-
-<td align="center" width="33%">
-
-### ⚙️ Backend
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express" />
-
-</td>
-
-<td align="center" width="33%">
-
-### 🎨 Frontend
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-
-### 🗄️ Databases
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgresql" />
-
-</td>
-
-<td align="center">
-
-### 🤖 AI / ML
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-
-<br>
-
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" />
-
-</td>
-
-<td align="center">
-
-### 🛠️ Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,postman,vscode" />
-
-</td>
-
 </tr>
 </table>
 
+---
+
+## 💼 Experience
+
+### **Web Developer Intern** — *Labdox Pvt. Ltd.* *(Pune, India)*
+**March 2026 – May 2026** | `Node.js` • `TypeScript` • `Express.js` • `Prisma` • `JWT` • `HLS`
+
+- Engineered and maintained **15+ production REST APIs** for a scalable Learning Management System (LMS).
+- Implemented **JWT authentication** and Role-Based Access Control (RBAC), alongside OTP/session synchronization and **HLS video streaming** workflows.
+- 🏅 Recognized as **Intern of the Month** for consistent backend performance and debugging speed.
+
+---
+
+## ⚡ Tech Arsenal
+
+<div align="center">
+
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev" height="32" /> |
+| **Backend & APIs** | <img src="https://skillicons.dev" height="32" /> |
+| **AI / ML & GenAI** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" height="32" /> &nbsp; <img src="https://shields.io" height="28" /> <img src="https://shields.io" height="28" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,tailwind" height="32" /> |
+| **Databases & DevOps** | <img src="https://skillicons.dev" height="32" /> |
+
 </div>
 
 ---
 
-# 📊 GitHub Universe
+## 📊 GitHub Activity & Consistency
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=shriom17&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF"/>
+<img src="https://streak-stats.demolab.com?user=shriom17&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
 
-</div>
+<br>
 
----
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/shriom17">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:shriomapal@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://vercel.app" width="95%" />
 
 </div>
 
@@ -280,12 +166,8 @@ Node.js • TypeScript • Prisma • JWT • REST APIs • HLS
 
 <div align="center">
 
-### 🌟 *"Those who can imagine anything, can create the impossible."*
+*"Those who can imagine anything, can create the impossible."* — **Alan Turing**
 
-**— Alan Turing**
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00D9FF&height=100&section=footer"/>
+<img src="https://vercel.app" width="100%" />
 
 </div>
